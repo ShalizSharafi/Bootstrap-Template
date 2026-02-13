@@ -1,0 +1,27 @@
+*{
+       box-sizing: border-box;
+       padding: 0;
+       margin: 0;
+}
+body{
+       width: 100%;
+       /* overflow-x:hidden; */
+}
+li{
+       list-style-type: none;
+}
+
+a{
+       text-decoration: none;
+       color: inherit;
+       &:visited{
+              color: inheirt;
+       }
+}
+
+.row{
+       width: 100%;
+       display: flex;
+       flex-wrap: wrap;
+}
+
